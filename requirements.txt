@@ -1,0 +1,8 @@
+# Compatible ranges for Python 3.9+; use requirements-tested.txt to recreate
+# the exact benchmark environment with Python 3.13.5.
+numpy>=1.24,<3
+scipy>=1.10,<2
+scikit-learn>=1.2,<2
+pandas>=1.5,<3
+matplotlib>=3.6,<4
+threadpoolctl>=3.1,<4

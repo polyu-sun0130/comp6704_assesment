@@ -1,0 +1,11 @@
+test_global_majorization (test_optimization.MathTests.test_global_majorization) ... ok
+test_gradient (test_optimization.MathTests.test_gradient) ... ok
+test_lambda_max (test_optimization.MathTests.test_lambda_max) ... ok
+test_metric_prox_optimality (test_optimization.MathTests.test_metric_prox_optimality) ... ok
+test_solver_agreement_and_certificate (test_optimization.MathTests.test_solver_agreement_and_certificate) ... ok
+test_fivefold_and_features (test_physionet_adapter.AdapterTests.test_fivefold_and_features) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.382s
+
+OK
